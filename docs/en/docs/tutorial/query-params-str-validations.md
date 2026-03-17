@@ -345,7 +345,7 @@ Imagine that you want the parameter to be `item-query`.
 Like in:
 
 ```
-http://127.0.0.18000/items/?item-query=foobaritems
+(http://127.0.0.1:8000/items/?item-query=foobaritems)
 ```
 
 But `item-query` is not a valid Python variable name.
